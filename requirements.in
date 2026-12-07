@@ -1,4 +1,4 @@
-# Provisional dependency inventory; not a pinned or tested environment.
+# Provisional dependency inventory from static inspection; not pinned or tested.
 numpy
 pandas
 scipy
@@ -7,3 +7,6 @@ joblib
 matplotlib
 openpyxl
 requests
+geopandas
+shapely
+Pillow
