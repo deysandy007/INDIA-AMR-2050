@@ -1,0 +1,9 @@
+# Provisional dependency inventory; not a pinned or tested environment.
+numpy
+pandas
+scipy
+statsmodels
+joblib
+matplotlib
+openpyxl
+requests
