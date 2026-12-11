@@ -1,0 +1,19 @@
+Level	Pathogen	Direction	Count	Denominator	Percentage
+ARG–indicator relationships	ECO	Increasing	182	238	76.47058823529412
+ARG–indicator relationships	ECO	Decreasing	38	238	15.966386554621849
+ARG–indicator relationships	ECO	Constant	18	238	7.563025210084033
+ARG–indicator relationships	KPN	Increasing	63	158	39.87341772151899
+ARG–indicator relationships	KPN	Decreasing	82	158	51.89873417721519
+ARG–indicator relationships	KPN	Constant	13	158	8.227848101265822
+Species-specific ARGs	ECO	Increasing	38	50	76
+Species-specific ARGs	ECO	Decreasing	4	50	8
+Species-specific ARGs	ECO	Constant	1	50	2
+Species-specific ARGs	ECO	Increasing / Constant	2	50	4
+Species-specific ARGs	ECO	Decreasing / Constant	1	50	2
+Species-specific ARGs	ECO	Mixed	4	50	8
+Species-specific ARGs	KPN	Increasing	13	27	48.148148148148145
+Species-specific ARGs	KPN	Decreasing	11	27	40.74074074074074
+Species-specific ARGs	KPN	Constant	0	27	0
+Species-specific ARGs	KPN	Increasing / Constant	0	27	0
+Species-specific ARGs	KPN	Decreasing / Constant	3	27	11.11111111111111
+Species-specific ARGs	KPN	Mixed	0	27	0
