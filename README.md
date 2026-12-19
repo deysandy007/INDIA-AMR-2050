@@ -2,21 +2,22 @@
 
 Research software repository for a genomic antimicrobial resistance study of *Escherichia coli* and *Klebsiella pneumoniae* in India, including historical indicator associations and conditional projections to 2050.
 
-**Repository status: preparation.** The documentation and directory scaffold are present. The original analysis scripts, exact software environment, and approved source data have not yet been imported or independently reproduced. This repository does not yet constitute a complete reproducibility release.
+This is a code-only distribution of the project's Python analysis scripts and supporting documentation. The figure directories contain scripts for generating figures, not rendered manuscript figures. The repository is not a standalone reproduction package.
 
-## Organisation
+## Script locations
 
-| Directory | Purpose |
+| Directory | Contents |
 |---|---|
-| [scripts/](scripts/README.md) | Reviewed analysis scripts, organised by analytical stage |
-| [config/](config/README.md) | Local paths and verified analysis settings |
-| [docs/](docs/WORKFLOW.md) | Execution order, provenance and release checklist |
-| [data/](data/README.md) | Data availability and approved input manifests |
-| [tests/](tests/README.md) | Reconciliation and reproducibility checks |
+| [04_historical_prevalence/](04_historical_prevalence/) | Historical ARG prevalence audit and visualization |
+| [05_statistical_analysis/](05_statistical_analysis/) | Historical associations between indicators and ARG prevalence |
+| [06_forecasting_2050/](06_forecasting_2050/) | Indicator extrapolation and conditional ARG forecasts through 2050 |
+| [07_validation/](07_validation/) | Validation, sensitivity analyses, indicator clustering and principal component analysis |
+| [08_main_figures/](08_main_figures/) | Python scripts for main figures |
+| [09_supplementary_figures/](09_supplementary_figures/) | Python scripts for supplementary figures, forecast summaries and networks |
 
-## Getting started
+## Running the scripts
 
-Clone this repository and review [the workflow](docs/WORKFLOW.md) and [the release checklist](docs/RELEASE_CHECKLIST.md). The dependency list in `requirements.in` is provisional; an exact environment snapshot and verified execution commands will be added after reviewing the original pipeline.
+See the [workflow outline](docs/WORKFLOW.md), [script audit](docs/SCRIPT_AUDIT.md) and [data notes](data/README.md). The input data and a verified software environment are not bundled. Some scripts expect project-specific files and local Windows paths; configure those paths for your own copy of the inputs. The dependency list in `requirements.in` is provisional. End-to-end reproduction from raw inputs has not been verified.
 
 ## Interpretation
 
@@ -24,8 +25,4 @@ Genomic ARG carriage is not equivalent to phenotypic resistance. Conditional mat
 
 ## Attribution
 
-The forecasting approach draws on the methodological framework described in [Baker et al., Nature Communications (2026)](https://doi.org/10.1038/s41467-026-78346-7) and the associated [SalmonellaChina repository](https://github.com/tan0101/SalmonellaChina). Exact upstream code provenance and licence compatibility must be reviewed before distributing adapted analysis scripts.
-
-## Data and licensing
-
-No unpublished results or raw data are included in this initial scaffold. See [data availability](data/README.md). A software licence and formal citation metadata will be added following author and upstream licence review.
+The forecasting approach draws on the methodological framework described in [Baker et al., Nature Communications (2026)](https://doi.org/10.1038/s41467-026-78346-7) and the associated [SalmonellaChina repository](https://github.com/tan0101/SalmonellaChina). Upstream code provenance and licence compatibility remain to be reviewed.
